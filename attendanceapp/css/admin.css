@@ -1,0 +1,192 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.page {
+    width: 90%;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.header-area {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo-area .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.logout-area {
+    margin-left: auto;
+}
+
+.btnlogout {
+    background-color: #ff5c5c;
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btnlogout:hover {
+    background-color: #ff2c2c;
+}
+
+.session-area {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.label-area label {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.dropdown-area {
+    flex-grow: 1;
+}
+
+.ddlclass {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.classlist-area {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.classcard {
+    padding: 15px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 18px;
+    flex-grow: 1;
+    min-width: 150px;
+    max-width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.classcard:hover {
+    background-color: #0056b3;
+    cursor: pointer;
+}
+/* General styling for the classdetails-area */
+.classdetails-area {
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+}
+
+/* Styling for the classdetails container */
+.classdetails {
+    display: flex; /* Align children in a row */
+    justify-content: space-between; /* Space out child elements */
+    gap: 20px; /* Space between children */
+}
+
+/* Styling for individual sections */
+.code-area,
+.title-area {
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    flex: 1; /* Make child elements flexible */
+    text-align: center; /* Center text horizontally */
+}
+
+/* Specific styling for code area */
+.code-area {
+    font-weight: bold;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Specific styling for title area */
+.title-area {
+    font-size: 20px;
+    color: #666;
+    font-weight: bold;
+}
+
+/* Optional: Add hover effect for classdetails sections */
+.code-area:hover,
+.title-area:hover {
+    background-color: #e0e0e0;
+}
+.studentlist label {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.studentdetails {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr 1fr 1fr 2fr 1fr 1fr 1fr;
+    background-color: #ffffff;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.studentdetails:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+.studentdetails > div {
+    padding: 5px;
+    text-align: center;
+}
+
+.studentlist-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr 1fr 1fr 2fr 1fr 1fr 1fr;
+    font-weight: bold;
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.studentlist-header > div {
+    padding: 5px;
+    text-align: center;
+}

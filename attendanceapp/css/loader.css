@@ -1,0 +1,30 @@
+.lockscreen {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    position:fixed;
+    opacity: .4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    visibility: hidden;
+    flex-direction: column;
+}
+.applylockscreen{
+    opacity: .4;
+    visibility: visible;
+}
+.spinner{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    border-top: solid 5px rgb(18, 28, 119);
+    border-right: solid 5px rgb(132, 25, 34);
+    border-bottom: solid 5px rgb(45, 177, 74);
+    border-left: solid 5px transparent;
+    animation: spin 2s linear infinite;
+}
+@keyframes spin{
+    0%{transform: rotate(0deg);}
+    100%{transform: rotate(360deg);}
+}
